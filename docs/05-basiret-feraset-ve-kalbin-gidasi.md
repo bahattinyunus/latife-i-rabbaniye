@@ -4,6 +4,8 @@
 
 # 5. Kalp Gözünü Açmak: Basiret, Feraset ve Organların Gıdası
 
+![Kalp Gözünü Açmak — Basiret, Feraset ve Kalbin Gıdası](../assets/05-basiret-feraset-kalbin-gidasi.jpg)
+
 > *"Müminin ferasetinden sakının; çünkü o, Allah'ın nuruyla bakar."*  
 > — **Hadis-i Şerif**, *Tirmizî, Tefsîru'l-Kur'ân, 15 (Hicr Suresi tefsiri)*
 

@@ -56,6 +56,8 @@
 
 ## 2. Kavramsal Mimari: Zekâ, Akıl ve Latife-i Rabbaniye
 
+![Zekâ, Akıl ve Kalp Hiyerarşisi — Motor, Direksiyon ve Rota Mimarisi](assets/01-zeka-akil-kalp.jpg)
+
 Günlük dilde çoğu zaman birbirinin yerine kullanılan **zekâ**, **akıl** ve **kalp** kavramları, insanın iç dünyasında birbirinden kesin sınırlarla ayrılan katmanlı bir karar mimarisi oluşturur.
 
 ```text
@@ -80,6 +82,8 @@ Günlük dilde çoğu zaman birbirinin yerine kullanılan **zekâ**, **akıl** v
 ---
 
 ## 3. Sözün İkna Gücü ve Ahir Zaman Epistemolojisi: Fesahat, Cezalet, Belagat
+
+![Sözün İkna Gücü — Fesahat, Cezalet ve Belagat](assets/02-belagat-ve-ikna.jpg)
 
 Bilimsel faaliyet (*fen*), kalpten ziyade aklın ürünüdür ve doğası gereği olguların **"nasıl"** gerçekleştiğini inceler. Bir entomolog, arının kanat çırpma frekansını veya bal enzimlerini bütün ayrıntılarıyla çözer; fakat arının *"neden"* bal yaptığını ve bu hikmetin kime işaret ettiğini sorgulamak pozitif fennin sınırlarını aşar.
 
@@ -129,6 +133,8 @@ Eski Said'den Yeni Said'e geçiş sürecinde (yaklaşık 7-8 yıllık sancılı 
 ---
 
 ## 6. Kalp Gözünü Açmak: Basiret, Feraset ve Organların Gıdası
+
+![Kalp Gözünü Açmak — Basiret, Feraset ve Kalbin Gıdası](assets/05-basiret-feraset-kalbin-gidasi.jpg)
 
 Kalpte iman kuvvetlendiğinde insanda iki manevi yeti —adeta iki kanat— açılır:
 
@@ -298,7 +304,10 @@ latife-i-rabbaniye/
 │   ├── risale-i-nur-atiflari.md                 # Katre, İşârâtü'l-İ'câz ve Mektubat pasajları
 │   └── klasik-dusunce-diyaloglari.md            # Gazâlî, İbn Arabî, Râzî, Mevlânâ, Muhâsibî
 └── assets/
-    └── cover-illustration.jpg                   # Zekâ, Akıl ve Kalp küreleri kavramsal görseli
+    ├── cover-illustration.jpg                   # Zekâ, Akıl ve Kalp küreleri kapak görseli
+    ├── 01-zeka-akil-kalp.jpg                    # Bölüm 1: Motor, direksiyon ve rota mekanizması
+    ├── 02-belagat-ve-ikna.jpg                   # Bölüm 2: Sözün ikna gücü ve belagat dalgaları
+    └── 05-basiret-feraset-kalbin-gidasi.jpg     # Bölüm 5: Basiret, feraset ve kalbin gıdası
 ```
 
 ### Hızlı Erişim Haritası
@@ -314,7 +323,7 @@ latife-i-rabbaniye/
 | **Antoloji** | [Kur'an ve Hadis Nassları](anthologies/kuran-ve-hadis-nasslari.md) | Kalp, akıl, feraset ve mühürlenme üzerine ayet-hadis derlemesi |
 | **Antoloji** | [Risale-i Nur Atıfları ve Sözlük](anthologies/risale-i-nur-atiflari.md) | Eserlere göre pasajlar ve temel kavramlar sözlüğü |
 | **Antoloji** | [Klasik Düşünce Diyalogları](anthologies/klasik-dusunce-diyaloglari.md) | Gazâlî, İbn Arabî, Râzî, Mevlânâ, Muhâsibî, İbn Kayyim, İmam Rabbânî |
-| **Görsel & Lisans** | [Kapak İllüstrasyonu](assets/cover-illustration.jpg) · [Lisans Metni](LICENSE) | Zekâ, Akıl ve Kalp küreleri görseli ve CC BY-SA 4.0 lisansı |
+| **Görsel & Lisans** | [Kapak İllüstrasyonu](assets/cover-illustration.jpg) · [Bölüm Görselleri](assets/) · [Lisans Metni](LICENSE) | Kapak ve 1, 2, 5. bölüm illüstrasyonları ile CC BY-SA 4.0 lisansı |
 
 ---
 

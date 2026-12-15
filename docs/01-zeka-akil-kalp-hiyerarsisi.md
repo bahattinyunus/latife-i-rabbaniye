@@ -4,6 +4,8 @@
 
 # 1. Zekâ, Akıl ve Kalp Hiyerarşisi: Motor, Direksiyon ve Rota Mimarisi
 
+![Zekâ, Akıl ve Kalp Hiyerarşisi — Motor, Direksiyon ve Rota Mimarisi](../assets/01-zeka-akil-kalp.jpg)
+
 > *"Kalpten maksat, sanevberî (çam kozalağı) gibi bir et parçası değildir. Belki bir latife-i rabbaniyedir ki, mazhar-ı hissiyatı vicdan, ma'kes-i efkârı dimağdır."*  
 > — **Bediüzzaman Said Nursi**, *İşârâtü'l-İ'câz* (Bakara Suresi, 7. Ayet Tefsiri)
 

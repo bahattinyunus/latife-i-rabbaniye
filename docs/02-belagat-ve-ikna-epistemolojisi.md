@@ -4,6 +4,8 @@
 
 # 2. Sözün İkna Gücü ve Ahir Zaman Epistemolojisi: Fesahat, Cezalet, Belagat
 
+![Sözün İkna Gücü — Fesahat, Cezalet ve Belagat](../assets/02-belagat-ve-ikna.jpg)
+
 > *"Fesahat, cezalet ve belagat; ahir zamanda ilim ve fenlerin en parlağı olacak ve hüküm ile kuvvet onların eline geçecektir."*  
 > — **Bediüzzaman Said Nursi**, *Sözler* (Yirminci Söz, İkinci Makam özeti)
 
