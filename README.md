@@ -1,6 +1,10 @@
 <div align="center">
 
 # Latife-i Rabbaniye
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### Zekâ, Akıl ve Kalp Hiyerarşisinde Epistemolojik Denge, İman Psikolojisi ve İrade Mimarisi
 
 [![Lisans](https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
