@@ -353,3 +353,10 @@ latife-i-rabbaniye/
 Metin analizlerine, klasik kaynak tahkiklerine, yeni düşünür alıntılarına veya kavramsal şemalara katkıda bulunmak için `Pull Request` açabilir ya da `Issues` sekmesi üzerinden tartışma başlatabilirsiniz.
 
 Bu çalışma **[Creative Commons Atıf-AynıLisanslaPaylaş 4.0 Uluslararası (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.tr)** lisansı ile lisanslanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakınız.
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
